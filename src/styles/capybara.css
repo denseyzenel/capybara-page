@@ -1,0 +1,136 @@
+/* Capybara character styles */
+.capybara {
+    position: absolute;
+    bottom: 25%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 200px;
+    height: 140px;
+    cursor: pointer;
+    z-index: 10;
+    transition: transform 0.3s ease;
+}
+
+.capybara-body {
+    position: absolute;
+    width: 180px;
+    height: 100px;
+    background: #a67c52;
+    border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+}
+
+.capybara-head {
+    position: absolute;
+    width: 90px;
+    height: 70px;
+    background: #a67c52;
+    border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+    top: -30px;
+    left: -10px;
+}
+
+.capybara-ear {
+    position: absolute;
+    width: 25px;
+    height: 25px;
+    background: #8c6239;
+    border-radius: 50%;
+}
+
+.ear-left {
+    top: -15px;
+    left: 5px;
+}
+
+.ear-right {
+    top: -15px;
+    left: 50px;
+}
+
+.capybara-eye {
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    background: #000;
+    border-radius: 50%;
+    top: 15px;
+    animation: blink 4s infinite;
+}
+
+.eye-left {
+    left: 20px;
+}
+
+.eye-right {
+    left: 55px;
+    animation-delay: 0.5s;
+}
+
+.capybara-nose {
+    position: absolute;
+    width: 25px;
+    height: 20px;
+    background: #603813;
+    border-radius: 50%;
+    top: 35px;
+    left: 35px;
+}
+
+.capybara-leg {
+    position: absolute;
+    width: 25px;
+    height: 40px;
+    background: #8c6239;
+    border-radius: 10px;
+    bottom: -30px;
+}
+
+.leg-front-left {
+    left: 30px;
+}
+
+.leg-front-right {
+    left: 65px;
+}
+
+.leg-back-left {
+    right: 65px;
+}
+
+.leg-back-right {
+    right: 30px;
+}
+
+.capybara:hover {
+    transform: translateX(-50%) translateY(-20px);
+}
+
+/* Walking animation */
+@keyframes walk-left {
+    0%, 100% {
+        transform: rotate(0deg);
+    }
+    50% {
+        transform: rotate(15deg);
+    }
+}
+
+@keyframes walk-right {
+    0%, 100% {
+        transform: rotate(0deg);
+    }
+    50% {
+        transform: rotate(-15deg);
+    }
+}
+
+.walking .leg-front-left, .walking .leg-back-right {
+    animation: walk-left 0.6s infinite;
+    transform-origin: top;
+}
+
+.walking .leg-front-right, .walking .leg-back-left {
+    animation: walk-right 0.6s infinite;
+    animation-delay: 0.3s;
+    transform-origin: top;
+}

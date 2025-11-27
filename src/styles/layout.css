@@ -1,0 +1,128 @@
+/* Layout styles */
+.scene {
+    position: relative;
+    height: 500px;
+    width: 100%;
+    overflow: hidden;
+    background: linear-gradient(0deg, #8ec5fc 0%, #e0c3fc 100%);
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    margin-bottom: 2rem;
+}
+
+.content {
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+.card-img {
+    height: 200px;
+    background: #f0f0f0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #aaa;
+    font-weight: bold;
+}
+
+.card-content {
+    padding: 1.5rem;
+}
+
+.card h3 {
+    margin-bottom: 1rem;
+    color: #2c3e50;
+}
+
+.card p {
+    color: #7f8c8d;
+    line-height: 1.6;
+}
+
+/* Scene elements */
+.water {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 40%;
+    background: linear-gradient(0deg, #4facfe 0%, #00f2fe 100%);
+    border-top-left-radius: 50%;
+    border-top-right-radius: 50%;
+    transform: scale(1.5);
+    opacity: 0.8;
+}
+
+.ground {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 30%;
+    background: linear-gradient(0deg, #85FFBD 0%, #FFFB7D 100%);
+}
+
+.sun {
+    position: absolute;
+    top: 10%;
+    right: 10%;
+    width: 80px;
+    height: 80px;
+    background: radial-gradient(circle, #ffde59 0%, #ff914d 100%);
+    border-radius: 50%;
+    box-shadow: 0 0 40px #ffde59;
+    cursor: pointer;
+    transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+
+.sun:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 60px #ffde59;
+}
+
+.cloud {
+    position: absolute;
+    background: white;
+    border-radius: 50%;
+    opacity: 0.9;
+}
+
+.cloud:nth-child(1) {
+    width: 100px;
+    height: 60px;
+    top: 20%;
+    left: 10%;
+}
+
+.cloud:nth-child(2) {
+    width: 80px;
+    height: 50px;
+    top: 15%;
+    left: 50%;
+}
+
+.cloud:nth-child(3) {
+    width: 120px;
+    height: 70px;
+    top: 25%;
+    left: 80%;
+}
